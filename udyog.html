@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>UDYOG STRUCTURES</title>
+    <link rel="stylesheet" href="styles.css">
+    </head>
+<body>
+<h1 style="background-color:DodgerBlue;">UDYOUG STRUCTURES</h1>
+<h1>Consulting Civil Engineers</h1>
+
+<img src="images/images.jpg" alt="Flowers in Chania">
+
+<p>KRANTHI KUMAR K M.Tech Structures from S.U.University College of Engineering Tirupati.</p>
+  <p>Engineering Mechanics. This line is added123.</p>
+    <p>Engineering Mechanics. This line is added123.</p>
+    <p>Engineering Mechanics. This line is added 253.</p>
+  <h1>This is a Heading</h1>
+
+  
+<!-- Simple scrolling text -->
+<marquee behavior="scroll" direction="left" scrollamount="5">
+    This is scrolling text using the &lt;marquee&gt; tag.
+</marquee>
+
+<!-- Bounce effect -->
+<marquee behavior="alternate" direction="right" scrollamount="8">
+    This text bounces back and forth.
+</marquee>
+
+</body>
+</html>
+Attributes:
+
+behavior: scroll, slide, or alternate
+direction: left, right, up, down
+scrollamount: speed (higher = faster)
+scrolldelay: delay between movements (in ms)
+2. Modern CSS Alternative (Recommended)
+Html
+
+Copy code
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Marquee</title>
+    <style>
+        .marquee {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            box-sizing: border-box;
+        }
+        .marquee span {
+            display: inline-block;
+            padding-left: 100%;
+            animation: scroll 10s linear infinite;
+        }
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="marquee">
+    <span>YOU ARE SAFE ONLY IF YOUR BUILDIGN IS SAFE.</span>
+</div>
+</body>
+</html>
