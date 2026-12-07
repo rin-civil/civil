@@ -69,5 +69,44 @@ Copy code
 <div class="marquee">
     <span>YOU ARE SAFE ONLY IF YOUR BUILDIGN IS SAFE.</span>
 </div>
+    <a>
+  class="whatsapp-button"
+  href="https://wa.me/15551234567?text=Hi%2C%20I%20have%20a%20question."
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Chat with us on WhatsApp"
+  <span class="whatsapp-icon" aria-hidden="true">✆</span>
+  <span>Chat with us</span>
+</a>
+<style>
+  .whatsapp-button {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    border-radius: 999px;
+    background: #25d366;
+    color: #fff;
+    font: 600 16px/1.2 Arial, sans-serif;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgb(0 0 0 / 20%);
+  }
+  .whatsapp-button:hover {
+    background: #1ebe5d;
+  }
+  .whatsapp-icon {
+    font-size: 22px;
+  }
+  @media (max-width: 480px) {
+    .whatsapp-button {
+      right: 14px;
+      bottom: 14px;
+    }
+  }
+</style>
 </body>
 </html>
